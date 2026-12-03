@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/../SpendSmart-Personal-Finance-Analytics-System/.idea/SpendSmart-Personal-Finance-Analytics-System.iml" filepath="$PROJECT_DIR$/../SpendSmart-Personal-Finance-Analytics-System/.idea/SpendSmart-Personal-Finance-Analytics-System.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/StudentDashBoard.iml" filepath="$PROJECT_DIR$/.idea/StudentDashBoard.iml" />
     </modules>
   </component>
