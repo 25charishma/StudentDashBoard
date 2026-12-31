@@ -5,6 +5,7 @@ import json
 import pandas as pd
 import matplotlib.pyplot as plt
 
+
 # File names
 JSON_FILE = "students.json"
 CSV_FILE = "students.csv"
@@ -589,6 +590,7 @@ def student_study_hours_bar_chart(students):
     plt.tight_layout()
     plt.show()
 
+
 def pie_chart(students):
     names = []
     study_hours = []
@@ -609,15 +611,33 @@ def pie_chart(students):
     plt.title("Student-wise Study Hours Distribution")
     plt.show()
 
+    def student_study_hours_histogram(students):
+        study_hours = []
+        for student in students:
+            if student.total_hours is not None:
+                study_hours.append(student.total_hours)
+        if len(study_hours) == 0:
+            print("No study hour data available!")
+            return
+        plt.figure(figsize=(8, 5))
+        plt.hist(study_hours, bins=5, edgecolor='black')
+        plt.title("Student Study Hours Distribution")
+        plt.xlabel("Study Hours")
+        plt.ylabel("Number of Students")
+
+        plt.grid(axis='y')
+
+        plt.show()
 
 # Data Visualization submenu
-def data_visualization_menu(students, student_study_hours_Pie_chart=None):
+def data_visualization_menu(students):
     while True:
         print("\n--- DATA VISUALIZATION ---")
         print("1. Student Study Hours - Line Chart")
         print("2. Display Student Study Hours - Bar Chart")
-        print("3.Display Student Study Hours - pie Chart")
-        print("4. Back to Main Menu")
+        print("3.Display Student study Hours - pie chart")
+        print("4.Display Student study Hours - Histogram Chart")
+        print("5.Back to Main Menu")
 
         choice = input("\nEnter your choice: ").strip()
 
@@ -626,16 +646,18 @@ def data_visualization_menu(students, student_study_hours_Pie_chart=None):
         elif choice == "2":
             student_study_hours_bar_chart(students)
 
-        elif choice == "3":
+        elif choice=="3":
 
             pie_chart(students)
-
-
-
-
         elif choice=="4":
 
+            student_study_hours_bar_chart(students)
+
+        elif choice=="5":
             break
+
+
+
 
 
         else:
