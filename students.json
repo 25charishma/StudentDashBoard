@@ -1,0 +1,79 @@
+[
+    {
+        "student_id": "101",
+        "name": "Charishma",
+        "subjects": {
+            "python": 3.0,
+            "java": 4.0,
+            "Mathematics": 5.0
+        },
+        "study_date": "30-12-2026",
+        "total_hours": 12.0,
+        "average_hours": 4.0,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "102",
+        "name": "Charitha",
+        "subjects": {
+            "English": 2.0,
+            "Linux": 3.0,
+            "Frontend": 4.0
+        },
+        "study_date": "30-12-2026",
+        "total_hours": 9.0,
+        "average_hours": 3.0,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "103",
+        "name": "Dhanalakshmi",
+        "subjects": {
+            "Science": 3.0,
+            "Hindi": 2.0
+        },
+        "study_date": "30-12-2026",
+        "total_hours": 5.0,
+        "average_hours": 2.5,
+        "status": "Moderate Study Schedule"
+    },
+    {
+        "student_id": "104",
+        "name": "Hameeda",
+        "subjects": {
+            "Mathematics": 4.0,
+            "Social": 2.0,
+            "English": 1.0,
+            "Telugu": 3.0
+        },
+        "study_date": "30-12-2026",
+        "total_hours": 10.0,
+        "average_hours": 2.5,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "105",
+        "name": "Vishal",
+        "subjects": {
+            "Linux": 3.0,
+            "python": 2.0
+        },
+        "study_date": "30-12-2026",
+        "total_hours": 5.0,
+        "average_hours": 2.5,
+        "status": "Moderate Study Schedule"
+    },
+    {
+        "student_id": "106",
+        "name": "Abhi",
+        "subjects": {
+            "Java": 4.0,
+            "Hindi": 2.0,
+            "Frontend": 3.0
+        },
+        "study_date": "30-12-2026",
+        "total_hours": 9.0,
+        "average_hours": 3.0,
+        "status": "Good Study Schedule"
+    }
+]
